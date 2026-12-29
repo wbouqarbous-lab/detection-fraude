@@ -1,0 +1,8 @@
+lightgbm
+mlflow
+kagglehub
+pandas
+numpy
+scikit-learn
+matplotlib
+jupyter
